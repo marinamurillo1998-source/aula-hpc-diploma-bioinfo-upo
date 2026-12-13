@@ -1,0 +1,25 @@
+Nombre del script ejecutado:
+02-blast.sbatch
+
+Comando utilizado para enviar el trabajo a la cola:
+sbatch 02-blast.sbatch
+
+Identificador del trabajo (JobID):
+3
+
+Consulta del estado del trabajo:
+squeue -u "$USER"
+
+JOBID PARTITION NAME USER ST TIME NODES NODELIST(REASON)
+
+No aparecieron trabajos activos en la cola de ejecución.
+
+Contenido del fichero de salida blast-3.out:
+
+Resultado: resultados/hits-3.tsv
+Número de alineamientos: 2
+
+Contenido del fichero resultados/hits-3.tsv:
+
+consulta_docente referencia_objetivo 100.000 180 1.24e-93 325
+consulta_docente referencia_objetivo 100.000 12 0.020 22.9
